@@ -7,8 +7,8 @@ Software engineer working across backend systems, distributed systems, and AI/ag
 </p>
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tobi0412&show_icons=true&count_private=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tobi0412&layout=compact&hide_border=true" />
+  <img height="165" src="https://github-readme-stats-sigma-pink.vercel.app/api?username=tobi0412&show_icons=true&count_private=true&hide_border=true" />
+  <img height="165" src="https://github-readme-stats-sigma-pink.vercel.app/api/top-langs/?username=tobi0412&layout=compact&hide_border=true" />
 </p>
 
 <p align="left">
