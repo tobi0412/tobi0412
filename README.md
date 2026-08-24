@@ -11,10 +11,6 @@ Software engineer working across backend systems, distributed systems, and AI/ag
   <img height="165" src="https://github-readme-stats-sigma-pink.vercel.app/api/top-langs/?username=tobi0412&layout=compact&hide_border=true" />
 </p>
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=tobi0412&hide_border=true" />
-</p>
-
 ## University Projects (ITBA)
 
 Group coursework where I was a core contributor, forked here for visibility:
