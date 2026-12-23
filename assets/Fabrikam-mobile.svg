@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150">
+<rect x="1" y="1" width="358" height="148" rx="10" fill="#141b27" stroke="#313c50"/>
+<path d="M10 2H350" stroke="#55e3bb" stroke-width="4" stroke-linecap="round"/>
+<g font-family="Arial,sans-serif" fill="#e3e9f3">
+<text x="17" y="37" font-size="20" font-weight="bold" fill="#55e3bb">Fabrikam</text>
+<path d="M327 36l14-14m-13 0h13v13" stroke="#55e3bb" stroke-width="2" fill="none"/>
+<text x="17" y="71" font-size="16">Turn batches of CVs into</text>
+<text x="17" y="93" font-size="16">editable Word reports.</text>
+<text x="17" y="128" font-size="14" fill="#b8c8dc">FastAPI · Next.js</text></g></svg>
