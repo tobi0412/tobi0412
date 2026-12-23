@@ -4,7 +4,9 @@
 
 I work with customers to troubleshoot production issues, build API integrations, and improve AI agents. I work mainly in Python, TypeScript, and Java.
 
-[LinkedIn](https://www.linkedin.com/in/tobias-ves-losada) · [Public repositories](https://github.com/tobi0412?tab=repositories)
+[![Email Tobias at tobiasveslosada@gmail.com](assets/email.svg)](mailto:tobiasveslosada@gmail.com) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/tobias-ves-losada)
+
+[Public repositories](https://github.com/tobi0412?tab=repositories)
 
 ## Selected projects
 
